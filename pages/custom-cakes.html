@@ -25,7 +25,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.1.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../responsive.css">
 </head>
@@ -55,10 +55,6 @@
                 </div>
             </div>
         </div>
-    </div>
-    </div>
-    </div>
-    </div>
     </div>
 
     <!-- ============== NAVBAR ============== -->
@@ -96,9 +92,7 @@
         <section class="page-header">
             <div class="container">
                 <h1>Custom Cake Orders</h1>
-                <p
-                    style="color:var(--color-primary);font-family:var(--font-display);font-style:italic;font-size:1.25rem;margin-bottom:1rem">
-                    Your vision, our creation.</p>
+                <p class="page-header-sub">Your vision, our creation.</p>
                 <nav class="breadcrumb" aria-label="Breadcrumb">
                     <a href="../index.html">Home</a>
                     <i class="fas fa-chevron-right" aria-hidden="true"></i>
@@ -114,7 +108,7 @@
 
                     <!-- LEFT - INFO -->
                     <aside class="order-info reveal">
-                        <img src="../images/cakes/cake_3.jpg" alt="Beautiful custom designed cake by Bake Masters"
+                        <img src="../images/cakes/cake_4.png" alt="Beautiful custom designed cake by Bake Masters"
                             loading="lazy">
 
                         <h2>Design Your Dream Cake</h2>
@@ -123,9 +117,7 @@
                             We'll bring your idea to life and send a confirmation on WhatsApp.</p>
 
                         <div class="order-steps">
-                            <h3
-                                style="font-family:var(--font-body);font-size:0.875rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--color-primary);margin-bottom:1rem">
-                                How It Works</h3>
+                            <h3 class="order-steps-heading">How It Works</h3>
 
                             <div class="order-step">
                                 <span class="step-number">1</span>
@@ -164,8 +156,7 @@
                     <!-- RIGHT - FORM -->
                     <div class="order-form-card reveal">
                         <h2 class="form-title">Custom Cake Order</h2>
-                        <p class="form-subtitle">Fields marked with <span style="color:var(--color-error)">*</span> are
-                            required</p>
+                        <p class="form-subtitle">Fields marked with <span class="required">*</span> are required</p>
 
                         <form id="cakeOrderForm" novalidate>
                             <div class="form-grid">
@@ -244,7 +235,6 @@
                 </div>
             </div>
         </section>
-        </div>
 
         <!-- ============== BULK ORDER FORM ============== -->
         <section class="section" id="bulk-orders" style="background:#fff">
@@ -253,8 +243,8 @@
                     <span class="section-eyebrow">FOR BIG EVENTS</span>
                     <h2 class="section-title">Bulk Orders & Events</h2>
                     <p style="max-width:600px;margin:1rem auto 0;color:var(--color-text-muted)">Planning a wedding,
-                        corporate
-                        event, or large party? Tell us your requirements and we'll craft a perfect package for you.</p>
+                        corporate event, or large party? Tell us your requirements and we'll craft a perfect package for
+                        you.</p>
                 </div>
 
                 <div class="order-form-card reveal"
@@ -323,7 +313,7 @@
 
     </main>
 
-    <!-- ============== FOOTER (same as index) ============== -->
+    <!-- ============== FOOTER ============== -->
     <footer class="footer" role="contentinfo">
         <div class="container">
             <div class="footer-grid">
@@ -365,8 +355,8 @@
                 <div class="footer-col">
                     <h4>Contact Us</h4>
                     <ul class="footer-contact">
-                        <li><i class="fas fa-phone" aria-hidden="true"></i><a href="https://wa.me/917548871030"
-                                target="_blank" rel="noopener">+91 81294 45984</a></li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+918129445984">+91 81294
+                                45984</a></li>
                         <li><i class="fas fa-envelope" aria-hidden="true"></i><a
                                 href="mailto:mybakemasters@gmail.com">mybakemasters@gmail.com</a></li>
                         <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Urambu, Choozhal,<br>Tamil Nadu -
@@ -381,11 +371,6 @@
                         <li><a href="terms.html">Terms &amp; Conditions</a></li>
                         <li><a href="privacy-policy.html">Privacy Policy</a></li>
                     </ul>
-                    <div class="footer-socials" style="margin-top:1rem">
-                        <a href="https://www.instagram.com/mybakemasters" target="_blank" rel="noopener"
-                            aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -415,7 +400,6 @@
             <p>We're about to open WhatsApp with your order details filled in. If you have a photo of the cake design
                 you want, please attach it in the chat before hitting send — that helps us match it exactly.</p>
             <button type="button" class="btn btn-whatsapp-big" id="modalContinueBtn">
-                <i class="fab fa-whatsapp" aria-hidden="true"></i>
                 Continue to WhatsApp
             </button>
         </div>
