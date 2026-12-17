@@ -62,7 +62,7 @@
 
     <!-- Google Fonts -->
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
 
     <!-- Font Awesome -->
@@ -71,6 +71,7 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="hero-christmas.css">
 
     <!-- Schema.org Local Business JSON-LD -->
     <script type="application/ld+json">
@@ -154,8 +155,13 @@
         <nav class="navbar" aria-label="Main navigation">
             <div class="container">
                 <div class="navbar-inner">
-                    <a href="index.html" class="logo" aria-label="Bake Masters home">
-                        <img src="images/logo.png" alt="Bake Masters - Freshness In Every Bite" width="150" height="50">
+                    <!-- Christmas edition logo (homepage only); original: images/logo.png -->
+                    <a href="index.html" class="logo logo--xmas" aria-label="Bake Masters home">
+                        <picture>
+                            <source srcset="images/logo-christmas.webp" type="image/webp">
+                            <img src="images/logo-christmas.png" alt="Bake Masters - Freshness In Every Bite"
+                                width="720" height="303" fetchpriority="high">
+                        </picture>
                     </a>
                     <ul class="nav-menu" role="menubar">
                         <li role="none"><a href="index.html" role="menuitem" class="active">Home</a></li>
@@ -179,29 +185,102 @@
     </header>
 
     <main>
-        <!-- ============== HERO ============== -->
-        <section class="hero" aria-label="Welcome">
-            <div class="container">
-                <div class="hero-inner">
-                    <div class="hero-content">
-                        <span class="hero-eyebrow">WELCOME TO</span>
-                        <h1 class="hero-title">BAKE<br>MASTERS</h1>
-                        <p class="hero-tagline">Freshness In Every Bite.</p>
-                        <p class="hero-description">From our oven to your heart. Discover a wide range of delicious
-                            cakes, pastries, breads and more – baked fresh every day.</p>
-                        <div class="hero-buttons">
-                            <button class="btn btn-primary" data-whatsapp aria-label="Order on WhatsApp">
-                                <i class="fab fa-whatsapp" aria-hidden="true"></i> ORDER ON WHATSAPP
-                            </button>
-                            <a href="pages/gallery.html" class="btn btn-outline">VIEW MENU</a>
-                        </div>
-                    </div>
-                    <div class="hero-image">
-                        <img src="images/main.jpeg" alt="Premium chocolate drip cake by Bake Masters" width="600"
-                            height="600" fetchpriority="high" decoding="async">
+        <!-- ============== HERO: CHRISTMAS WONDERLAND ==============
+             Styles: hero-christmas.css · Script: hero-christmas.js (+ hero-christmas-scene.js, Three.js, lazy-loaded)
+             All classes use the "xmas-" prefix, so no other section is affected. -->
+        <section class="xmas-hero" aria-labelledby="xmas-hero-title">
+            <!-- Hide the intro elements before first paint (only when motion is allowed, see hero-christmas.css).
+                 Failsafe: if hero-christmas.js never runs, show the final state after 4s. -->
+            <script>
+                document.documentElement.classList.add('xmas-js');
+                setTimeout(function () {
+                    if (!window.xmasHeroStarted) document.documentElement.classList.remove('xmas-js');
+                }, 4000);
+            </script>
+
+            <!-- Decorative sky: gradient, moon, stars, snowdrift -->
+            <div class="xmas-sky" aria-hidden="true">
+                <div class="xmas-stars"></div>
+                <div class="xmas-moon"></div>
+                <div class="xmas-warmth"></div>
+                <svg class="xmas-drift" viewBox="0 0 1440 220" preserveAspectRatio="none" focusable="false">
+                    <defs>
+                        <linearGradient id="xmasDriftFill" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#FFFDF8" />
+                            <stop offset="1" stop-color="#F2ECE0" />
+                        </linearGradient>
+                    </defs>
+                    <path fill="#E9E3D6" opacity="0.55"
+                        d="M0 120 C180 80 320 110 480 96 C680 78 820 40 1040 70 C1200 92 1330 60 1440 74 L1440 220 L0 220 Z" />
+                    <path fill="url(#xmasDriftFill)"
+                        d="M0 150 C200 118 360 146 560 132 C760 118 900 96 1100 112 C1260 124 1360 104 1440 110 L1440 220 L0 220 Z" />
+                </svg>
+            </div>
+
+            <!-- Far snow + gold bokeh + sleigh sparkle trail -->
+            <canvas class="xmas-snow xmas-snow--back" aria-hidden="true"></canvas>
+
+            <!-- Santa's sleigh (SVG injected by hero-christmas.js) -->
+            <div class="xmas-santa" aria-hidden="true"></div>
+
+            <div class="xmas-inner">
+                <!-- Left: copy -->
+                <div class="xmas-content">
+                    <p class="xmas-eyebrow xmas-reveal" style="--d:0.1s">
+                        <span class="xmas-eyebrow-star" aria-hidden="true"></span>
+                        Bake Masters <span class="xmas-eyebrow-sep" aria-hidden="true"></span> Christmas
+                    </p>
+
+                    <h1 class="xmas-title" id="xmas-hero-title">
+                        <span class="xmas-line"><span class="xmas-line-inner" style="--d:0.2s">A Season Baked</span></span>
+                        <span class="xmas-line"><span class="xmas-line-inner" style="--d:0.34s">With <em>Magic.</em></span></span>
+                    </h1>
+
+                    <p class="xmas-text xmas-reveal" style="--d:0.55s">
+                        Celebrate the joy of Christmas with delightful treats, handcrafted sweetness, and moments
+                        worth sharing.
+                    </p>
+
+                    <div class="xmas-actions xmas-reveal" style="--d:0.7s">
+                        <a class="xmas-btn xmas-btn--primary" href="pages/contact.html">
+                            <span>CONTACT US</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <!-- Uses the site-wide WhatsApp handler in script.js ([data-whatsapp]) -->
+                        <button class="xmas-btn xmas-btn--ghost" type="button" data-whatsapp
+                            data-whatsapp-msg="Hello Bake Masters, I'd like to order the White Plum cake for Christmas."
+                            aria-label="Order White Plum cake on WhatsApp">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>ORDER PLUM</span>
+                        </button>
                     </div>
                 </div>
+
+                <!-- Right: 3D Christmas scene -->
+                <div class="xmas-stage">
+                    <div class="xmas-stage-glow" aria-hidden="true"></div>
+                    <canvas class="xmas-gl" aria-hidden="true"></canvas>
+
+                    <!-- Shown if WebGL / the 3D scene is unavailable -->
+                    <figure class="xmas-fallback">
+                        <img src="images/cakes/white_plum_1.jpg" alt="Bake Masters White Plum cake, a Christmas classic"
+                            width="640" height="640" loading="lazy" decoding="async">
+                    </figure>
+
+                    <!-- Accessible hit-area over the featured gift (positioned by hero-christmas.js) -->
+                    <button class="xmas-gift-btn" type="button" aria-pressed="false"
+                        aria-label="Open the Christmas gift" hidden>
+                        <span class="xmas-gift-hint" aria-hidden="true">
+                            <span class="xmas-gift-hint-dot"></span>Open your gift
+                        </span>
+                    </button>
+
+                    <div class="xmas-surprise" role="status" aria-live="polite"></div>
+                </div>
             </div>
+
+            <!-- A few soft foreground flakes -->
+            <canvas class="xmas-snow xmas-snow--front" aria-hidden="true"></canvas>
         </section>
 
         <!-- ============== CATEGORIES ============== -->
@@ -296,8 +375,7 @@
                     <article class="product-card reveal">
                         <div class="product-image">
                             <span class="product-badge">Best Seller</span>
-                            <img src="images/cookies.jpg" alt="Freshly baked cookies by Bake Masters"
-                                loading="lazy">
+                            <img src="images/cookies.jpg" alt="Freshly baked cookies by Bake Masters" loading="lazy">
                         </div>
                         <div class="product-info">
                             <h3>Cookies</h3>
@@ -464,8 +542,9 @@
     </footer>
 
     <!-- ============== FLOATING ELEMENTS ============== -->
-    <a href="pages/custom-cakes.html" class="cake-float" aria-label="Order a custom cake">
-        <i class="fas fa-cake-candles" aria-hidden="true"></i>
+    <!-- Christmas styling + "Merry Christmas" burst on click: hero-christmas.css / hero-christmas.js -->
+    <a href="pages/custom-cakes.html" class="cake-float xmas-float" aria-label="Order a custom cake">
+        <i class="fas fa-gift" aria-hidden="true"></i>
         <span class="cake-float-label">Order Now</span>
     </a>
 
@@ -474,6 +553,7 @@
     </button>
 
     <!-- ============== SCRIPTS ============== -->
+    <script src="hero-christmas.js" defer></script>
     <script src="script.js" defer></script>
 </body>
 

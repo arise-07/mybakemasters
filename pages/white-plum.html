@@ -27,6 +27,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.1.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../responsive.css">
+    <link rel="stylesheet" href="../white-plum.css">
+    <link rel="preload" as="image" href="../images/cakes/white-plum-hero.webp" type="image/webp">
 </head>
 
 <body>
@@ -88,201 +90,325 @@
         </nav>
     </header>
 
-    <main>
+    <main class="plum">
 
         <!-- ============== HERO ============== -->
-        <section class="wp-hero" aria-label="White Plum hero">
-            <div class="wp-hero-inner">
-                <div class="wp-hero-content reveal">
-                    <span class="wp-label">
-                        <i class="fas fa-star" aria-hidden="true"></i>
-                        Signature Creation
-                    </span>
-                    <h1 class="wp-hero-title">
-                        The <span>White</span><br>Plum Cake
+        <section class="plum-hero" aria-labelledby="plum-title">
+            <div class="container plum-hero-inner">
+                <div class="plum-hero-copy">
+                    <h1 class="plum-hero-title" id="plum-title">
+                        <span class="plum-line"><span class="plum-in" style="--d:0.15s">The <em>White</em></span></span>
+                        <span class="plum-line"><span class="plum-in" style="--d:0.28s">Plum Cake</span></span>
                     </h1>
-                    <p class="wp-hero-tagline">
+                    <p class="plum-hero-tagline plum-in" style="--d:0.45s">
                         Light, creamy, and loved by everyone — including those who never liked plum cake before.
                     </p>
-                    <div class="hero-buttons wp-hero-btns">
-                        <button class="btn btn-primary" data-whatsapp
+
+                    <ul class="plum-facts plum-in" style="--d:0.58s" aria-label="At a glance">
+                        <li><i class="fas fa-sun" aria-hidden="true"></i> Golden butter crumb</li>
+                        <li><i class="fas fa-seedling" aria-hidden="true"></i> Real fruit &amp; nuts</li>
+                        <li><i class="fas fa-egg" aria-hidden="true"></i> Eggless on request</li>
+                    </ul>
+
+                    <div class="plum-hero-btns plum-in" style="--d:0.7s">
+                        <button class="plum-btn plum-btn--gold" type="button" data-whatsapp
                             data-whatsapp-msg="Hi Bake Masters, I'd like to order a White Plum cake. Please share the sizes and prices available.">
-                            <i class="fab fa-whatsapp" aria-hidden="true"></i> ORDER NOW
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i> Order Now
                         </button>
-                        <a href="#story" class="btn btn-outline">OUR STORY ↓</a>
+                        <a href="#story" class="plum-btn plum-btn--ghost">
+                            Our Story <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <p class="plum-hero-note plum-in" style="--d:0.82s">
+                        <i class="fas fa-location-dot" aria-hidden="true"></i>
+                        Baked fresh in Urambu, Choozhal &middot; Pickup or delivery
+                    </p>
+                </div>
+
+                <div class="plum-stage">
+                    <figure class="plum-photo plum-in" style="--d:0.25s">
+                        <picture>
+                            <source srcset="../images/cakes/white-plum-hero.webp" type="image/webp">
+                            <img src="../images/cakes/white-plum-hero.jpg"
+                                alt="Bake Masters White Plum cake in its kraft gift box, wrapped in parchment"
+                                width="1536" height="1024" fetchpriority="high" decoding="async">
+                        </picture>
+                    </figure>
+                </div>
+            </div>
+
+            <a href="#what" class="plum-scroll" aria-label="Scroll to learn more">
+                <span aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <!-- ============== WHAT IS IT ============== -->
+        <section class="plum-intro" id="what" aria-labelledby="plum-what-title">
+            <div class="container plum-intro-inner">
+                <div class="plum-collage reveal">
+                    <figure class="plum-collage-main">
+                        <picture>
+                            <source srcset="../images/cakes/white-plum-gift-box.webp" type="image/webp">
+                            <img src="../images/cakes/white_plum_3.png"
+                                alt="White Plum cake in a Bake Masters gift box, wrapped in parchment" width="1024"
+                                height="559" loading="lazy" decoding="async">
+                        </picture>
+                    </figure>
+                    <figure class="plum-collage-small">
+                        <picture>
+                            <source srcset="../images/cakes/white-plum-plate.webp" type="image/webp">
+                            <img src="../images/cakes/white_plum_1.jpg" alt="A whole White Plum cake on a ceramic stand"
+                                width="1000" height="546" loading="lazy" decoding="async">
+                        </picture>
+                    </figure>
+                    <div class="plum-collage-badge" aria-hidden="true">
+                        <span>Our</span><strong>Signature</strong><i class="fas fa-star"></i>
                     </div>
                 </div>
-                <div class="wp-hero-image-reveal">
-                    <img src="../images/cakes/white_plum_2.png" alt="Bake Masters signature White Plum cake" width="480"
-                        height="480" fetchpriority="high" decoding="async">
+
+                <div class="plum-intro-copy">
+                    <span class="plum-eyebrow reveal">What is it</span>
+                    <h2 class="plum-h2 reveal" id="plum-what-title" style="--d:0.08s">Not Your Typical <em>Christmas Cake</em></h2>
+                    <p class="plum-lead reveal" style="--d:0.16s">A White Plum cake is a lighter, golden-hued version of the
+                        traditional Christmas plum cake. Instead of the dark fruit base soaked in rum and spices, ours is
+                        built on a buttery, moist crumb loaded with golden raisins, cashews, and a warm blend of gentle
+                        spices — cinnamon, cardamom, and a hint of vanilla.</p>
+                    <p class="reveal" style="--d:0.22s">The result is a cake that carries all the festive warmth of a plum
+                        cake — the aroma, the richness, the occasion — without the strong, bitter notes that put many
+                        people off the original.</p>
+
+                    <ul class="plum-traits">
+                        <li class="plum-trait reveal" style="--d:0.05s">
+                            <span class="plum-trait-icon"><i class="fas fa-sun" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Golden &amp; Light</h3>
+                                <p>No dark caramel. Soft, pale crumb that melts in the mouth.</p>
+                            </div>
+                        </li>
+                        <li class="plum-trait reveal" style="--d:0.12s">
+                            <span class="plum-trait-icon"><i class="fas fa-seedling" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Real Fruit &amp; Nuts</h3>
+                                <p>Golden raisins, cashews, and candied peel — no artificial flavours.</p>
+                            </div>
+                        </li>
+                        <li class="plum-trait reveal" style="--d:0.19s">
+                            <span class="plum-trait-icon"><i class="fas fa-wind" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Gentle Spice</h3>
+                                <p>Warm without being overpowering. Cinnamon, cardamom, vanilla.</p>
+                            </div>
+                        </li>
+                        <li class="plum-trait reveal" style="--d:0.26s">
+                            <span class="plum-trait-icon"><i class="fas fa-heart" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Everyone Loves It</h3>
+                                <p>Even those who have never liked plum cake before.</p>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- ============== WHAT IS IT ============== -->
-        <section class="wp-what section" aria-label="What is White Plum cake">
+        <!-- ============== TASTING NOTES ============== -->
+        <section class="plum-notes" aria-labelledby="plum-notes-title">
             <div class="container">
-                <div class="wp-what-inner">
-                    <div class="wp-what-text reveal">
-                        <span class="section-eyebrow">WHAT IS IT</span>
-                        <h2>Not Your Typical Christmas Cake</h2>
-                        <p>A White Plum cake is a lighter, golden-hued version of the traditional Christmas plum cake.
-                            Instead of the dark fruit base soaked in rum and spices, ours is built on a buttery, moist
-                            crumb loaded with golden raisins, cashews, and a warm blend of gentle spices — cinnamon,
-                            cardamom, and a hint of vanilla.</p>
-                        <p>The result is a cake that carries all the festive warmth of a plum cake — the aroma, the
-                            richness, the occasion — without the strong, bitter notes that put many people off the
-                            original.</p>
+                <header class="plum-head reveal">
+                    <span class="plum-eyebrow">Inside every slice</span>
+                    <h2 class="plum-h2" id="plum-notes-title">What You'll <em>Taste</em></h2>
+                </header>
 
-                        <div class="wp-traits">
-                            <div class="wp-trait">
-                                <i class="fas fa-sun" aria-hidden="true"></i>
-                                <div class="wp-trait-text">
-                                    <h4>Golden &amp; Light</h4>
-                                    <p>No dark caramel. Soft, pale crumb that melts in the mouth.</p>
-                                </div>
-                            </div>
-                            <div class="wp-trait">
-                                <i class="fas fa-seedling" aria-hidden="true"></i>
-                                <div class="wp-trait-text">
-                                    <h4>Real Fruit &amp; Nuts</h4>
-                                    <p>Golden raisins, cashews, and candied peel — no artificial flavours.</p>
-                                </div>
-                            </div>
-                            <div class="wp-trait">
-                                <i class="fas fa-wind" aria-hidden="true"></i>
-                                <div class="wp-trait-text">
-                                    <h4>Gentle Spice</h4>
-                                    <p>Warm without being overpowering. Cinnamon, cardamom, vanilla.</p>
-                                </div>
-                            </div>
-                            <div class="wp-trait">
-                                <i class="fas fa-users" aria-hidden="true"></i>
-                                <div class="wp-trait-text">
-                                    <h4>Everyone Loves It</h4>
-                                    <p>Even those who have never liked plum cake before.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="plum-notes-grid">
+                    <article class="plum-note reveal" style="--d:0.05s">
+                        <span class="plum-note-num" aria-hidden="true">01</span>
+                        <span class="plum-note-icon"><i class="fas fa-mug-hot" aria-hidden="true"></i></span>
+                        <h3>The Aroma</h3>
+                        <p>Warm cinnamon, cardamom and a hint of vanilla — all the festive warmth of a plum cake.</p>
+                    </article>
+                    <article class="plum-note reveal" style="--d:0.15s">
+                        <span class="plum-note-num" aria-hidden="true">02</span>
+                        <span class="plum-note-icon"><i class="fas fa-feather" aria-hidden="true"></i></span>
+                        <h3>The Crumb</h3>
+                        <p>Buttery, moist and pale gold. Soft enough to melt in the mouth.</p>
+                    </article>
+                    <article class="plum-note reveal" style="--d:0.25s">
+                        <span class="plum-note-num" aria-hidden="true">03</span>
+                        <span class="plum-note-icon"><i class="fas fa-sun" aria-hidden="true"></i></span>
+                        <h3>The Finish</h3>
+                        <p>Clean and warm, with no bitterness — so you reach for a second slice.</p>
+                    </article>
+                </div>
 
-                    <div class="wp-what-visual reveal">
-                        <img src="../images/cakes/white_plum_3.png" alt="Close up of Bake Masters White Plum cake"
-                            loading="lazy">
-                        <div class="wp-badge-float" aria-hidden="true">
-                            Our<br>Signature<br>★
-                        </div>
-                    </div>
+                <div class="plum-mix reveal">
+                    <span class="plum-mix-label">In the mix</span>
+                    <ul>
+                        <li>Butter crumb</li>
+                        <li>Golden raisins</li>
+                        <li>Cashews</li>
+                        <li>Candied peel</li>
+                        <li>Cinnamon</li>
+                        <li>Cardamom</li>
+                        <li>Vanilla</li>
+                    </ul>
+                    <span class="plum-mix-note"><i class="fas fa-leaf" aria-hidden="true"></i> No artificial flavours</span>
                 </div>
             </div>
         </section>
 
         <!-- ============== ORIGIN STORY ============== -->
-        <section class="wp-story" id="story" aria-label="Origin story">
-            <div class="container">
-                <div class="wp-story-inner">
-                    <span class="section-eyebrow">THE STORY BEHIND IT</span>
-                    <h2 class="reveal">Born from a Simple Observation</h2>
-
-                    <div class="wp-story-body">
-
-                        <div class="wp-story-card reveal" data-step="The Problem">
-                            <p>Every Christmas season, we'd bake the traditional dark plum cake — the kind soaked in
-                                dark caramel, heavy spices, and dried fruits. People would pick it up out of
-                                tradition. But quietly, many of them would say the same thing: <strong>"I don't really
-                                    like plum cake."</strong> Too dark. Too bitter. Too heavy. They bought it because it
-                                felt like the right thing to do for Christmas — not because they genuinely looked
-                                forward to eating it.</p>
-                        </div>
-
-                        <div class="wp-story-card reveal" data-step="The Idea">
-                            <p>That observation sat with us. Plum cake season is one of the most special times of the
-                                year for a bakery. So we asked ourselves: <strong>what if we kept everything people
-                                    love about a plum cake — the aroma, the occasion, the nuts, the fruit — but stripped
-                                    away everything they don't?</strong> No dark caramel. No overpowering rum extract.
-                                No bitterness. A lighter base, the same warmth, the same celebration. Just made for
-                                everyone.</p>
-                        </div>
-
-                        <div class="wp-story-card reveal" data-step="The Launch">
-                            <p>We quietly introduced the White Plum alongside our regular plum cake one season,
-                                expecting it to be a small side offering. <strong>It outsold the original within the
-                                    first week.</strong> Customers who had never ordered plum cake from us before were
-                                calling back. Families started gifting it. People who grew up saying they hated plum
-                                cake were finishing it in a sitting. We knew then — this wasn't just a recipe. This
-                                was something we had to own.</p>
-                        </div>
-
-                        <div class="wp-story-card reveal" data-step="Today">
-                            <p>The White Plum is now one of our most-requested products, not just during Christmas
-                                but through the year. It has become the cake that people point to when they talk
-                                about Bake Masters. <strong>We're proud of it — not because it's different, but
-                                    because it proved that the best ideas come from actually listening to the people
-                                    you bake for.</strong></p>
-                        </div>
-
-                    </div>
+        <section class="plum-story" id="story" aria-labelledby="plum-story-title">
+            <div class="container plum-story-inner">
+                <div class="plum-story-aside">
+                    <span class="plum-eyebrow reveal">The story behind it</span>
+                    <h2 class="plum-h2 reveal" id="plum-story-title" style="--d:0.08s">Born from a Simple <em>Observation</em></h2>
+                    <figure class="plum-quote reveal" style="--d:0.16s">
+                        <blockquote>
+                            <p>“I don't really like plum cake.”</p>
+                        </blockquote>
+                        <figcaption>What we kept hearing, every Christmas season.</figcaption>
+                    </figure>
                 </div>
+
+                <ol class="plum-timeline">
+                    <li class="plum-step">
+                        <span class="plum-step-dot" aria-hidden="true"></span>
+                        <span class="plum-step-label">01 &mdash; The Problem</span>
+                        <h3>Too dark. Too bitter. Too heavy.</h3>
+                        <p>Every Christmas season, we'd bake the traditional dark plum cake — the kind soaked in dark
+                            caramel, heavy spices, and dried fruits. People would pick it up out of tradition. But
+                            quietly, many of them would say the same thing: <strong>“I don't really like plum
+                                cake.”</strong> They bought it because it felt like the right thing to do for Christmas
+                            — not because they genuinely looked forward to eating it.</p>
+                    </li>
+                    <li class="plum-step">
+                        <span class="plum-step-dot" aria-hidden="true"></span>
+                        <span class="plum-step-label">02 &mdash; The Idea</span>
+                        <h3>Keep the joy. Lose the heaviness.</h3>
+                        <p>That observation sat with us. Plum cake season is one of the most special times of the year
+                            for a bakery. So we asked ourselves: <strong>what if we kept everything people love about a
+                                plum cake — the aroma, the occasion, the nuts, the fruit — but stripped away everything
+                                they don't?</strong> No dark caramel. No overpowering rum extract. No bitterness. A
+                            lighter base, the same warmth, the same celebration. Just made for everyone.</p>
+                    </li>
+                    <li class="plum-step">
+                        <span class="plum-step-dot" aria-hidden="true"></span>
+                        <span class="plum-step-label">03 &mdash; The Launch</span>
+                        <h3>It outsold the original in a week.</h3>
+                        <p>We quietly introduced the White Plum alongside our regular plum cake one season, expecting it
+                            to be a small side offering. <strong>It outsold the original within the first
+                                week.</strong> Customers who had never ordered plum cake from us before were calling
+                            back. Families started gifting it. People who grew up saying they hated plum cake were
+                            finishing it in a sitting. We knew then — this wasn't just a recipe. This was something we
+                            had to own.</p>
+                    </li>
+                    <li class="plum-step">
+                        <span class="plum-step-dot" aria-hidden="true"></span>
+                        <span class="plum-step-label">04 &mdash; Today</span>
+                        <h3>The cake people know us for.</h3>
+                        <p>The White Plum is now one of our most-requested products, not just during Christmas but
+                            through the year. It has become the cake that people point to when they talk about Bake
+                            Masters. <strong>We're proud of it — not because it's different, but because it proved that
+                                the best ideas come from actually listening to the people you bake for.</strong></p>
+                    </li>
+                </ol>
             </div>
         </section>
 
         <!-- ============== COMPARE ============== -->
-        <section class="wp-compare section" aria-label="White plum vs traditional plum">
+        <section class="plum-compare" aria-labelledby="plum-compare-title">
             <div class="container">
-                <div style="text-align:center" class="reveal">
-                    <span class="section-eyebrow">SIDE BY SIDE</span>
-                    <h2>Why People Choose the White Plum</h2>
-                </div>
-                <div class="wp-compare-grid">
-                    <div class="wp-compare-card old reveal">
-                        <h3><i class="fas fa-times-circle" aria-hidden="true"></i> &nbsp;Traditional Dark Plum</h3>
-                        <ul class="wp-compare-list">
-                            <li><i class="fas fa-circle" aria-hidden="true"></i>Dark, heavy caramel base</li>
-                            <li><i class="fas fa-circle" aria-hidden="true"></i>Strong, sometimes bitter aftertaste</li>
-                            <li><i class="fas fa-circle" aria-hidden="true"></i>Overpowering spice and extract</li>
-                            <li><i class="fas fa-circle" aria-hidden="true"></i>Not for everyone's palate</li>
-                            <li><i class="fas fa-circle" aria-hidden="true"></i>Often bought out of tradition, not
-                                craving</li>
-                        </ul>
+                <header class="plum-head reveal">
+                    <span class="plum-eyebrow">Side by side</span>
+                    <h2 class="plum-h2" id="plum-compare-title">Why People Choose the <em>White Plum</em></h2>
+                </header>
+
+                <div class="plum-table reveal" role="table" aria-label="Traditional dark plum cake compared with the Bake Masters White Plum">
+                    <div class="plum-row plum-row--head" role="row">
+                        <span role="columnheader" class="plum-cell plum-cell--label"><span class="sr-only">Quality</span></span>
+                        <span role="columnheader" class="plum-cell plum-cell--old">Traditional Dark Plum</span>
+                        <span role="columnheader" class="plum-cell plum-cell--new"><i class="fas fa-star" aria-hidden="true"></i> Bake Masters White Plum</span>
                     </div>
-                    <div class="wp-compare-card new reveal">
-                        <h3><i class="fas fa-check-circle" aria-hidden="true"></i> &nbsp;Bake Masters White Plum</h3>
-                        <ul class="wp-compare-list">
-                            <li><i class="fas fa-check" aria-hidden="true"></i>Light golden butter crumb</li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i>Clean, warm finish — no bitterness</li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i>Gentle cinnamon, cardamom &amp; vanilla
-                            </li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i>Golden raisins, cashews, candied peel
-                            </li>
-                            <li><i class="fas fa-check" aria-hidden="true"></i>Loved by first-timers and traditionalists
-                                alike</li>
-                        </ul>
+                    <div class="plum-row" role="row">
+                        <span role="rowheader" class="plum-cell plum-cell--label">The base</span>
+                        <span role="cell" class="plum-cell plum-cell--old"><i class="fas fa-xmark" aria-hidden="true"></i>Dark, heavy caramel base</span>
+                        <span role="cell" class="plum-cell plum-cell--new"><i class="fas fa-check" aria-hidden="true"></i>Light golden butter crumb</span>
+                    </div>
+                    <div class="plum-row" role="row">
+                        <span role="rowheader" class="plum-cell plum-cell--label">The finish</span>
+                        <span role="cell" class="plum-cell plum-cell--old"><i class="fas fa-xmark" aria-hidden="true"></i>Strong, sometimes bitter aftertaste</span>
+                        <span role="cell" class="plum-cell plum-cell--new"><i class="fas fa-check" aria-hidden="true"></i>Clean, warm finish — no bitterness</span>
+                    </div>
+                    <div class="plum-row" role="row">
+                        <span role="rowheader" class="plum-cell plum-cell--label">The spice</span>
+                        <span role="cell" class="plum-cell plum-cell--old"><i class="fas fa-xmark" aria-hidden="true"></i>Overpowering spice and extract</span>
+                        <span role="cell" class="plum-cell plum-cell--new"><i class="fas fa-check" aria-hidden="true"></i>Gentle cinnamon, cardamom &amp; vanilla</span>
+                    </div>
+                    <div class="plum-row" role="row">
+                        <span role="rowheader" class="plum-cell plum-cell--label">Fruit &amp; nuts</span>
+                        <span role="cell" class="plum-cell plum-cell--old"><i class="fas fa-xmark" aria-hidden="true"></i>Dark fruit soaked in rum and spices</span>
+                        <span role="cell" class="plum-cell plum-cell--new"><i class="fas fa-check" aria-hidden="true"></i>Golden raisins, cashews, candied peel</span>
+                    </div>
+                    <div class="plum-row" role="row">
+                        <span role="rowheader" class="plum-cell plum-cell--label">Who it's for</span>
+                        <span role="cell" class="plum-cell plum-cell--old"><i class="fas fa-xmark" aria-hidden="true"></i>Not for everyone's palate — often bought out of tradition</span>
+                        <span role="cell" class="plum-cell plum-cell--new"><i class="fas fa-check" aria-hidden="true"></i>Loved by first-timers and traditionalists alike</span>
                     </div>
                 </div>
 
-                <div class="wp-note reveal">
-                    <i class="fas fa-info-circle" aria-hidden="true"></i>
-                    <span>Available throughout the year, not just Christmas season. Eggless variants available on
-                        request — let us know when you order. WhatsApp us for current sizes and pricing.</span>
-                </div>
+                <!-- Good to know -->
+                <ul class="plum-info" aria-label="Good to know">
+                    <li class="plum-info-card reveal" style="--d:0.05s">
+                        <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                        <h3>Available all year</h3>
+                        <p>Not just for Christmas — enjoy it any season.</p>
+                    </li>
+                    <li class="plum-info-card reveal" style="--d:0.12s">
+                        <i class="fas fa-egg" aria-hidden="true"></i>
+                        <h3>Eggless on request</h3>
+                        <p>Just let us know when you order.</p>
+                    </li>
+                    <li class="plum-info-card reveal" style="--d:0.19s">
+                        <i class="fas fa-store" aria-hidden="true"></i>
+                        <h3>Pickup or delivery</h3>
+                        <p>Fresh from our bakery in Urambu, Choozhal.</p>
+                    </li>
+                    <li class="plum-info-card reveal" style="--d:0.26s">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        <h3>Sizes &amp; pricing</h3>
+                        <p>WhatsApp us for current sizes and prices.</p>
+                    </li>
+                </ul>
             </div>
         </section>
 
         <!-- ============== ORDER CTA ============== -->
-        <section class="wp-order" aria-label="Order White Plum">
+        <section class="plum-order" aria-labelledby="plum-order-title">
             <div class="container">
-                <div class="reveal">
-                    <h2>Ready to Try It?</h2>
-                    <p>Order your White Plum cake fresh from our bakery in Urambu, Choozhal. Pickup or delivery — just
-                        WhatsApp us.</p>
-                    <div class="wp-order-btns">
-                        <button class="btn btn-dark" data-whatsapp
-                            data-whatsapp-msg="Hi Bake Masters, I'd like to order a White Plum cake. Please share the available sizes and pricing.">
-                            <i class="fab fa-whatsapp" aria-hidden="true"></i> ORDER ON WHATSAPP
-                        </button>
-                        <a href="custom-cakes.html" class="btn btn-outline-gold">
-                            WANT IT CUSTOM? →
-                        </a>
+                <div class="plum-order-card reveal">
+                    <div class="plum-order-copy">
+                        <span class="plum-eyebrow">Fresh from our oven</span>
+                        <h2 class="plum-h2" id="plum-order-title">Ready to <em>Try It?</em></h2>
+                        <p>Order your White Plum cake fresh from our bakery in Urambu, Choozhal. Pickup or delivery —
+                            just WhatsApp us.</p>
+                        <div class="plum-order-btns">
+                            <button class="plum-btn plum-btn--gold" type="button" data-whatsapp
+                                data-whatsapp-msg="Hi Bake Masters, I'd like to order a White Plum cake. Please share the available sizes and pricing.">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i> Order on WhatsApp
+                            </button>
+                            <a href="custom-cakes.html" class="plum-btn plum-btn--ghost">
+                                Want it custom? <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="plum-order-visual" aria-hidden="true">
+                        <div class="plum-order-glow"></div>
+                        <picture>
+                            <source srcset="../images/cakes/white-plum-stand.webp" type="image/webp">
+                            <img src="../images/cakes/white-plum-stand.png" alt="" width="1100" height="783"
+                                loading="lazy" decoding="async">
+                        </picture>
                     </div>
                 </div>
             </div>
@@ -374,6 +500,7 @@
         <i class="fas fa-chevron-up" aria-hidden="true"></i>
     </button>
     <script src="../script.js" defer></script>
+    <script src="../white-plum.js" defer></script>
 </body>
 
 </html>
